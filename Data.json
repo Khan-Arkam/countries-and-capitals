@@ -1,0 +1,1717 @@
+{
+  "afghanistan": {
+    "capital": "Kabul",
+    "code": "AF",
+    "latitude": "34.516666666666666",
+    "longitude": "69.183333",
+    "name": "Afghanistan"
+  },
+  "alandislands": {
+    "capital": "Mariehamn",
+    "code": "AX",
+    "latitude": "60.116667",
+    "longitude": "19.900000",
+    "name": "Aland Islands"
+  },
+  "albania": {
+    "capital": "Tirana",
+    "code": "AL",
+    "latitude": "41.31666666666667",
+    "longitude": "19.816667",
+    "name": "Albania"
+  },
+  "algeria": {
+    "capital": "Algiers",
+    "code": "DZ",
+    "latitude": "36.75",
+    "longitude": "3.050000",
+    "name": "Algeria"
+  },
+  "americansamoa": {
+    "capital": "Pago Pago",
+    "code": "AS",
+    "latitude": "-14.266666666666667",
+    "longitude": "-170.700000",
+    "name": "American Samoa"
+  },
+  "andorra": {
+    "capital": "Andorra la Vella",
+    "code": "AD",
+    "latitude": "42.5",
+    "longitude": "1.516667",
+    "name": "Andorra"
+  },
+  "angola": {
+    "capital": "Luanda",
+    "code": "AO",
+    "latitude": "-8.833333333333334",
+    "longitude": "13.216667",
+    "name": "Angola"
+  },
+  "anguilla": {
+    "capital": "The Valley",
+    "code": "AI",
+    "latitude": "18.216666666666665",
+    "longitude": "-63.050000",
+    "name": "Anguilla"
+  },
+  "antarctica": {
+    "capital": "N/A",
+    "code": "AQ",
+    "latitude": "0",
+    "longitude": "0.000000",
+    "name": "Antarctica"
+  },
+  "antiguaandbarbuda": {
+    "capital": "Saint John's",
+    "code": "AG",
+    "latitude": "17.116666666666667",
+    "longitude": "-61.850000",
+    "name": "Antigua and Barbuda"
+  },
+  "argentina": {
+    "capital": "Buenos Aires",
+    "code": "AR",
+    "latitude": "-34.583333333333336",
+    "longitude": "-58.666667",
+    "name": "Argentina"
+  },
+  "armenia": {
+    "capital": "Yerevan",
+    "code": "AM",
+    "latitude": "40.166666666666664",
+    "longitude": "44.500000",
+    "name": "Armenia"
+  },
+  "aruba": {
+    "capital": "Oranjestad",
+    "code": "AW",
+    "latitude": "12.516666666666667",
+    "longitude": "-70.033333",
+    "name": "Aruba"
+  },
+  "australia": {
+    "capital": "Canberra",
+    "code": "AU",
+    "latitude": "-35.266666666666666",
+    "longitude": "149.133333",
+    "name": "Australia"
+  },
+  "austria": {
+    "capital": "Vienna",
+    "code": "AT",
+    "latitude": "48.2",
+    "longitude": "16.366667",
+    "name": "Austria"
+  },
+  "azerbaijan": {
+    "capital": "Baku",
+    "code": "AZ",
+    "latitude": "40.38333333333333",
+    "longitude": "49.866667",
+    "name": "Azerbaijan"
+  },
+  "bahamas": {
+    "capital": "Nassau",
+    "code": "BS",
+    "latitude": "25.083333333333332",
+    "longitude": "-77.350000",
+    "name": "Bahamas"
+  },
+  "bahrain": {
+    "capital": "Manama",
+    "code": "BH",
+    "latitude": "26.233333333333334",
+    "longitude": "50.566667",
+    "name": "Bahrain"
+  },
+  "bangladesh": {
+    "capital": "Dhaka",
+    "code": "BD",
+    "latitude": "23.716666666666665",
+    "longitude": "90.400000",
+    "name": "Bangladesh"
+  },
+  "barbados": {
+    "capital": "Bridgetown",
+    "code": "BB",
+    "latitude": "13.1",
+    "longitude": "-59.616667",
+    "name": "Barbados"
+  },
+  "belarus": {
+    "capital": "Minsk",
+    "code": "BY",
+    "latitude": "53.9",
+    "longitude": "27.566667",
+    "name": "Belarus"
+  },
+  "belgium": {
+    "capital": "Brussels",
+    "code": "BE",
+    "latitude": "50.833333333333336",
+    "longitude": "4.333333",
+    "name": "Belgium"
+  },
+  "belize": {
+    "capital": "Belmopan",
+    "code": "BZ",
+    "latitude": "17.25",
+    "longitude": "-88.766667",
+    "name": "Belize"
+  },
+  "benin": {
+    "capital": "Porto-Novo",
+    "code": "BJ",
+    "latitude": "6.483333333333333",
+    "longitude": "2.616667",
+    "name": "Benin"
+  },
+  "bermuda": {
+    "capital": "Hamilton",
+    "code": "BM",
+    "latitude": "32.28333333333333",
+    "longitude": "-64.783333",
+    "name": "Bermuda"
+  },
+  "bhutan": {
+    "capital": "Thimphu",
+    "code": "BT",
+    "latitude": "27.466666666666665",
+    "longitude": "89.633333",
+    "name": "Bhutan"
+  },
+  "bolivia": {
+    "capital": "La Paz",
+    "code": "BO",
+    "latitude": "-16.5",
+    "longitude": "-68.150000",
+    "name": "Bolivia"
+  },
+  "bosniaandherzegovina": {
+    "capital": "Sarajevo",
+    "code": "BA",
+    "latitude": "43.86666666666667",
+    "longitude": "18.416667",
+    "name": "Bosnia and Herzegovina"
+  },
+  "botswana": {
+    "capital": "Gaborone",
+    "code": "BW",
+    "latitude": "-24.633333333333333",
+    "longitude": "25.900000",
+    "name": "Botswana"
+  },
+  "brazil": {
+    "capital": "Brasilia",
+    "code": "BR",
+    "latitude": "-15.783333333333333",
+    "longitude": "-47.916667",
+    "name": "Brazil"
+  },
+  "britishindianoceanterritory": {
+    "capital": "Diego Garcia",
+    "code": "IO",
+    "latitude": "-7.3",
+    "longitude": "72.400000",
+    "name": "British Indian Ocean Territory"
+  },
+  "britishvirginislands": {
+    "capital": "Road Town",
+    "code": "VG",
+    "latitude": "18.416666666666668",
+    "longitude": "-64.616667",
+    "name": "British Virgin Islands"
+  },
+  "bruneidarussalam": {
+    "capital": "Bandar Seri Begawan",
+    "code": "BN",
+    "latitude": "4.883333333333333",
+    "longitude": "114.933333",
+    "name": "Brunei Darussalam"
+  },
+  "bulgaria": {
+    "capital": "Sofia",
+    "code": "BG",
+    "latitude": "42.68333333333333",
+    "longitude": "23.316667",
+    "name": "Bulgaria"
+  },
+  "burkinafaso": {
+    "capital": "Ouagadougou",
+    "code": "BF",
+    "latitude": "12.366666666666667",
+    "longitude": "-1.516667",
+    "name": "Burkina Faso"
+  },
+  "burundi": {
+    "capital": "Bujumbura",
+    "code": "BI",
+    "latitude": "-3.3666666666666667",
+    "longitude": "29.350000",
+    "name": "Burundi"
+  },
+  "cambodia": {
+    "capital": "Phnom Penh",
+    "code": "KH",
+    "latitude": "11.55",
+    "longitude": "104.916667",
+    "name": "Cambodia"
+  },
+  "cameroon": {
+    "capital": "Yaounde",
+    "code": "CM",
+    "latitude": "3.8666666666666667",
+    "longitude": "11.516667",
+    "name": "Cameroon"
+  },
+  "canada": {
+    "capital": "Ottawa",
+    "code": "CA",
+    "latitude": "45.416666666666664",
+    "longitude": "-75.700000",
+    "name": "Canada"
+  },
+  "capeverde": {
+    "capital": "Praia",
+    "code": "CV",
+    "latitude": "14.916666666666666",
+    "longitude": "-23.516667",
+    "name": "Cape Verde"
+  },
+  "caymanislands": {
+    "capital": "George Town",
+    "code": "KY",
+    "latitude": "19.3",
+    "longitude": "-81.383333",
+    "name": "Cayman Islands"
+  },
+  "centralafricanrepublic": {
+    "capital": "Bangui",
+    "code": "CF",
+    "latitude": "4.366666666666666",
+    "longitude": "18.583333",
+    "name": "Central African Republic"
+  },
+  "chad": {
+    "capital": "N'Djamena",
+    "code": "TD",
+    "latitude": "12.1",
+    "longitude": "15.033333",
+    "name": "Chad"
+  },
+  "chile": {
+    "capital": "Santiago",
+    "code": "CL",
+    "latitude": "-33.45",
+    "longitude": "-70.666667",
+    "name": "Chile"
+  },
+  "china": {
+    "capital": "Beijing",
+    "code": "CN",
+    "latitude": "39.916666666666664",
+    "longitude": "116.383333",
+    "name": "China"
+  },
+  "christmasisland": {
+    "capital": "The Settlement",
+    "code": "CX",
+    "latitude": "-10.416666666666666",
+    "longitude": "105.716667",
+    "name": "Christmas Island"
+  },
+  "cocosislands": {
+    "capital": "West Island",
+    "code": "CC",
+    "latitude": "-12.166666666666666",
+    "longitude": "96.833333",
+    "name": "Cocos Islands"
+  },
+  "colombia": {
+    "capital": "Bogota",
+    "code": "CO",
+    "latitude": "4.6",
+    "longitude": "-74.083333",
+    "name": "Colombia"
+  },
+  "comoros": {
+    "capital": "Moroni",
+    "code": "KM",
+    "latitude": "-11.7",
+    "longitude": "43.233333",
+    "name": "Comoros"
+  },
+  "cookislands": {
+    "capital": "Avarua",
+    "code": "CK",
+    "latitude": "-21.2",
+    "longitude": "-159.766667",
+    "name": "Cook Islands"
+  },
+  "costarica": {
+    "capital": "San Jose",
+    "code": "CR",
+    "latitude": "9.933333333333334",
+    "longitude": "-84.083333",
+    "name": "Costa Rica"
+  },
+  "coted'ivoire": {
+    "capital": "Yamoussoukro",
+    "code": "CI",
+    "latitude": "6.816666666666666",
+    "longitude": "-5.266667",
+    "name": "Cote d'Ivoire"
+  },
+  "croatia": {
+    "capital": "Zagreb",
+    "code": "HR",
+    "latitude": "45.8",
+    "longitude": "16.000000",
+    "name": "Croatia"
+  },
+  "cuba": {
+    "capital": "Havana",
+    "code": "CU",
+    "latitude": "23.116666666666667",
+    "longitude": "-82.350000",
+    "name": "Cuba"
+  },
+  "curaã§ao": {
+    "capital": "Willemstad",
+    "code": "CW",
+    "latitude": "12.1",
+    "longitude": "-68.916667",
+    "name": "CuraÃ§ao"
+  },
+  "cyprus": {
+    "capital": "Nicosia",
+    "code": "CY",
+    "latitude": "35.166666666666664",
+    "longitude": "33.366667",
+    "name": "Cyprus"
+  },
+  "czechrepublic": {
+    "capital": "Prague",
+    "code": "CZ",
+    "latitude": "50.083333333333336",
+    "longitude": "14.466667",
+    "name": "Czech Republic"
+  },
+  "democraticrepublicofthecongo": {
+    "capital": "Kinshasa",
+    "code": "CD",
+    "latitude": "-4.316666666666666",
+    "longitude": "15.300000",
+    "name": "Democratic Republic of the Congo"
+  },
+  "denmark": {
+    "capital": "Copenhagen",
+    "code": "DK",
+    "latitude": "55.666666666666664",
+    "longitude": "12.583333",
+    "name": "Denmark"
+  },
+  "djibouti": {
+    "capital": "Djibouti",
+    "code": "DJ",
+    "latitude": "11.583333333333334",
+    "longitude": "43.150000",
+    "name": "Djibouti"
+  },
+  "dominica": {
+    "capital": "Roseau",
+    "code": "DM",
+    "latitude": "15.3",
+    "longitude": "-61.400000",
+    "name": "Dominica"
+  },
+  "dominicanrepublic": {
+    "capital": "Santo Domingo",
+    "code": "DO",
+    "latitude": "18.466666666666665",
+    "longitude": "-69.900000",
+    "name": "Dominican Republic"
+  },
+  "ecuador": {
+    "capital": "Quito",
+    "code": "EC",
+    "latitude": "-0.21666666666666667",
+    "longitude": "-78.500000",
+    "name": "Ecuador"
+  },
+  "egypt": {
+    "capital": "Cairo",
+    "code": "EG",
+    "latitude": "30.05",
+    "longitude": "31.250000",
+    "name": "Egypt"
+  },
+  "elsalvador": {
+    "capital": "San Salvador",
+    "code": "SV",
+    "latitude": "13.7",
+    "longitude": "-89.200000",
+    "name": "El Salvador"
+  },
+  "equatorialguinea": {
+    "capital": "Malabo",
+    "code": "GQ",
+    "latitude": "3.75",
+    "longitude": "8.783333",
+    "name": "Equatorial Guinea"
+  },
+  "eritrea": {
+    "capital": "Asmara",
+    "code": "ER",
+    "latitude": "15.333333333333334",
+    "longitude": "38.933333",
+    "name": "Eritrea"
+  },
+  "estonia": {
+    "capital": "Tallinn",
+    "code": "EE",
+    "latitude": "59.43333333333333",
+    "longitude": "24.716667",
+    "name": "Estonia"
+  },
+  "ethiopia": {
+    "capital": "Addis Ababa",
+    "code": "ET",
+    "latitude": "9.033333333333333",
+    "longitude": "38.700000",
+    "name": "Ethiopia"
+  },
+  "falklandislands": {
+    "capital": "Stanley",
+    "code": "FK",
+    "latitude": "-51.7",
+    "longitude": "-57.850000",
+    "name": "Falkland Islands"
+  },
+  "faroeislands": {
+    "capital": "Torshavn",
+    "code": "FO",
+    "latitude": "62",
+    "longitude": "-6.766667",
+    "name": "Faroe Islands"
+  },
+  "federatedstatesofmicronesia": {
+    "capital": "Palikir",
+    "code": "FM",
+    "latitude": "6.916666666666667",
+    "longitude": "158.150000",
+    "name": "Federated States of Micronesia"
+  },
+  "fiji": {
+    "capital": "Suva",
+    "code": "FJ",
+    "latitude": "-18.133333333333333",
+    "longitude": "178.416667",
+    "name": "Fiji"
+  },
+  "finland": {
+    "capital": "Helsinki",
+    "code": "FI",
+    "latitude": "60.166666666666664",
+    "longitude": "24.933333",
+    "name": "Finland"
+  },
+  "france": {
+    "capital": "Paris",
+    "code": "FR",
+    "latitude": "48.86666666666667",
+    "longitude": "2.333333",
+    "name": "France"
+  },
+  "frenchpolynesia": {
+    "capital": "Papeete",
+    "code": "PF",
+    "latitude": "-17.533333333333335",
+    "longitude": "-149.566667",
+    "name": "French Polynesia"
+  },
+  "frenchsouthernandantarcticlands": {
+    "capital": "Port-aux-FranÃ§ais",
+    "code": "TF",
+    "latitude": "-49.35",
+    "longitude": "70.216667",
+    "name": "French Southern and Antarctic Lands"
+  },
+  "gabon": {
+    "capital": "Libreville",
+    "code": "GA",
+    "latitude": "0.38333333333333336",
+    "longitude": "9.450000",
+    "name": "Gabon"
+  },
+  "georgia": {
+    "capital": "Tbilisi",
+    "code": "GE",
+    "latitude": "41.68333333333333",
+    "longitude": "44.833333",
+    "name": "Georgia"
+  },
+  "germany": {
+    "capital": "Berlin",
+    "code": "DE",
+    "latitude": "52.516666666666666",
+    "longitude": "13.400000",
+    "name": "Germany"
+  },
+  "ghana": {
+    "capital": "Accra",
+    "code": "GH",
+    "latitude": "5.55",
+    "longitude": "-0.216667",
+    "name": "Ghana"
+  },
+  "gibraltar": {
+    "capital": "Gibraltar",
+    "code": "GI",
+    "latitude": "36.13333333333333",
+    "longitude": "-5.350000",
+    "name": "Gibraltar"
+  },
+  "greece": {
+    "capital": "Athens",
+    "code": "GR",
+    "latitude": "37.983333333333334",
+    "longitude": "23.733333",
+    "name": "Greece"
+  },
+  "greenland": {
+    "capital": "Nuuk",
+    "code": "GL",
+    "latitude": "64.18333333333334",
+    "longitude": "-51.750000",
+    "name": "Greenland"
+  },
+  "grenada": {
+    "capital": "Saint George's",
+    "code": "GD",
+    "latitude": "12.05",
+    "longitude": "-61.750000",
+    "name": "Grenada"
+  },
+  "guam": {
+    "capital": "Hagatna",
+    "code": "GU",
+    "latitude": "13.466666666666667",
+    "longitude": "144.733333",
+    "name": "Guam"
+  },
+  "guatemala": {
+    "capital": "Guatemala City",
+    "code": "GT",
+    "latitude": "14.616666666666667",
+    "longitude": "-90.516667",
+    "name": "Guatemala"
+  },
+  "guernsey": {
+    "capital": "Saint Peter Port",
+    "code": "GG",
+    "latitude": "49.45",
+    "longitude": "-2.533333",
+    "name": "Guernsey"
+  },
+  "guinea": {
+    "capital": "Conakry",
+    "code": "GN",
+    "latitude": "9.5",
+    "longitude": "-13.700000",
+    "name": "Guinea"
+  },
+  "guinea-bissau": {
+    "capital": "Bissau",
+    "code": "GW",
+    "latitude": "11.85",
+    "longitude": "-15.583333",
+    "name": "Guinea-Bissau"
+  },
+  "guyana": {
+    "capital": "Georgetown",
+    "code": "GY",
+    "latitude": "6.8",
+    "longitude": "-58.150000",
+    "name": "Guyana"
+  },
+  "haiti": {
+    "capital": "Port-au-Prince",
+    "code": "HT",
+    "latitude": "18.533333333333335",
+    "longitude": "-72.333333",
+    "name": "Haiti"
+  },
+  "heardislandandmcdonaldislands": {
+    "capital": "N/A",
+    "code": "HM",
+    "latitude": "0",
+    "longitude": "0.000000",
+    "name": "Heard Island and McDonald Islands"
+  },
+  "honduras": {
+    "capital": "Tegucigalpa",
+    "code": "HN",
+    "latitude": "14.1",
+    "longitude": "-87.216667",
+    "name": "Honduras"
+  },
+  "hongkong": {
+    "capital": "N/A",
+    "code": "HK",
+    "latitude": "0",
+    "longitude": "0.000000",
+    "name": "Hong Kong"
+  },
+  "hungary": {
+    "capital": "Budapest",
+    "code": "HU",
+    "latitude": "47.5",
+    "longitude": "19.083333",
+    "name": "Hungary"
+  },
+  "iceland": {
+    "capital": "Reykjavik",
+    "code": "IS",
+    "latitude": "64.15",
+    "longitude": "-21.950000",
+    "name": "Iceland"
+  },
+  "india": {
+    "capital": "New Delhi",
+    "code": "IN",
+    "latitude": "28.6",
+    "longitude": "77.200000",
+    "name": "India"
+  },
+  "indonesia": {
+    "capital": "Jakarta",
+    "code": "ID",
+    "latitude": "-6.166666666666667",
+    "longitude": "106.816667",
+    "name": "Indonesia"
+  },
+  "iran": {
+    "capital": "Tehran",
+    "code": "IR",
+    "latitude": "35.7",
+    "longitude": "51.416667",
+    "name": "Iran"
+  },
+  "iraq": {
+    "capital": "Baghdad",
+    "code": "IQ",
+    "latitude": "33.333333333333336",
+    "longitude": "44.400000",
+    "name": "Iraq"
+  },
+  "ireland": {
+    "capital": "Dublin",
+    "code": "IE",
+    "latitude": "53.31666666666667",
+    "longitude": "-6.233333",
+    "name": "Ireland"
+  },
+  "isleofman": {
+    "capital": "Douglas",
+    "code": "IM",
+    "latitude": "54.15",
+    "longitude": "-4.483333",
+    "name": "Isle of Man"
+  },
+  "israel": {
+    "capital": "Jerusalem",
+    "code": "IL",
+    "latitude": "31.766666666666666",
+    "longitude": "35.233333",
+    "name": "Israel"
+  },
+  "italy": {
+    "capital": "Rome",
+    "code": "IT",
+    "latitude": "41.9",
+    "longitude": "12.483333",
+    "name": "Italy"
+  },
+  "jamaica": {
+    "capital": "Kingston",
+    "code": "JM",
+    "latitude": "18",
+    "longitude": "-76.800000",
+    "name": "Jamaica"
+  },
+  "japan": {
+    "capital": "Tokyo",
+    "code": "JP",
+    "latitude": "35.68333333333333",
+    "longitude": "139.750000",
+    "name": "Japan"
+  },
+  "jersey": {
+    "capital": "Saint Helier",
+    "code": "JE",
+    "latitude": "49.18333333333333",
+    "longitude": "-2.100000",
+    "name": "Jersey"
+  },
+  "jordan": {
+    "capital": "Amman",
+    "code": "JO",
+    "latitude": "31.95",
+    "longitude": "35.933333",
+    "name": "Jordan"
+  },
+  "kazakhstan": {
+    "capital": "Astana",
+    "code": "KZ",
+    "latitude": "51.166666666666664",
+    "longitude": "71.416667",
+    "name": "Kazakhstan"
+  },
+  "kenya": {
+    "capital": "Nairobi",
+    "code": "KE",
+    "latitude": "-1.2833333333333332",
+    "longitude": "36.816667",
+    "name": "Kenya"
+  },
+  "kiribati": {
+    "capital": "Tarawa",
+    "code": "KI",
+    "latitude": "-0.8833333333333333",
+    "longitude": "169.533333",
+    "name": "Kiribati"
+  },
+  "kosovo": {
+    "capital": "Pristina",
+    "code": "KO",
+    "latitude": "42.666666666666664",
+    "longitude": "21.166667",
+    "name": "Kosovo"
+  },
+  "kuwait": {
+    "capital": "Kuwait City",
+    "code": "KW",
+    "latitude": "29.366666666666667",
+    "longitude": "47.966667",
+    "name": "Kuwait"
+  },
+  "kyrgyzstan": {
+    "capital": "Bishkek",
+    "code": "KG",
+    "latitude": "42.86666666666667",
+    "longitude": "74.600000",
+    "name": "Kyrgyzstan"
+  },
+  "laos": {
+    "capital": "Vientiane",
+    "code": "LA",
+    "latitude": "17.966666666666665",
+    "longitude": "102.600000",
+    "name": "Laos"
+  },
+  "latvia": {
+    "capital": "Riga",
+    "code": "LV",
+    "latitude": "56.95",
+    "longitude": "24.100000",
+    "name": "Latvia"
+  },
+  "lebanon": {
+    "capital": "Beirut",
+    "code": "LB",
+    "latitude": "33.86666666666667",
+    "longitude": "35.500000",
+    "name": "Lebanon"
+  },
+  "lesotho": {
+    "capital": "Maseru",
+    "code": "LS",
+    "latitude": "-29.316666666666666",
+    "longitude": "27.483333",
+    "name": "Lesotho"
+  },
+  "liberia": {
+    "capital": "Monrovia",
+    "code": "LR",
+    "latitude": "6.3",
+    "longitude": "-10.800000",
+    "name": "Liberia"
+  },
+  "libya": {
+    "capital": "Tripoli",
+    "code": "LY",
+    "latitude": "32.88333333333333",
+    "longitude": "13.166667",
+    "name": "Libya"
+  },
+  "liechtenstein": {
+    "capital": "Vaduz",
+    "code": "LI",
+    "latitude": "47.13333333333333",
+    "longitude": "9.516667",
+    "name": "Liechtenstein"
+  },
+  "lithuania": {
+    "capital": "Vilnius",
+    "code": "LT",
+    "latitude": "54.68333333333333",
+    "longitude": "25.316667",
+    "name": "Lithuania"
+  },
+  "luxembourg": {
+    "capital": "Luxembourg",
+    "code": "LU",
+    "latitude": "49.6",
+    "longitude": "6.116667",
+    "name": "Luxembourg"
+  },
+  "macau": {
+    "capital": "N/A",
+    "code": "MO",
+    "latitude": "0",
+    "longitude": "0.000000",
+    "name": "Macau"
+  },
+  "macedonia": {
+    "capital": "Skopje",
+    "code": "MK",
+    "latitude": "42",
+    "longitude": "21.433333",
+    "name": "Macedonia"
+  },
+  "madagascar": {
+    "capital": "Antananarivo",
+    "code": "MG",
+    "latitude": "-18.916666666666668",
+    "longitude": "47.516667",
+    "name": "Madagascar"
+  },
+  "malawi": {
+    "capital": "Lilongwe",
+    "code": "MW",
+    "latitude": "-13.966666666666667",
+    "longitude": "33.783333",
+    "name": "Malawi"
+  },
+  "malaysia": {
+    "capital": "Kuala Lumpur",
+    "code": "MY",
+    "latitude": "3.1666666666666665",
+    "longitude": "101.700000",
+    "name": "Malaysia"
+  },
+  "maldives": {
+    "capital": "Male",
+    "code": "MV",
+    "latitude": "4.166666666666667",
+    "longitude": "73.500000",
+    "name": "Maldives"
+  },
+  "mali": {
+    "capital": "Bamako",
+    "code": "ML",
+    "latitude": "12.65",
+    "longitude": "-8.000000",
+    "name": "Mali"
+  },
+  "malta": {
+    "capital": "Valletta",
+    "code": "MT",
+    "latitude": "35.88333333333333",
+    "longitude": "14.500000",
+    "name": "Malta"
+  },
+  "marshallislands": {
+    "capital": "Majuro",
+    "code": "MH",
+    "latitude": "7.1",
+    "longitude": "171.383333",
+    "name": "Marshall Islands"
+  },
+  "mauritania": {
+    "capital": "Nouakchott",
+    "code": "MR",
+    "latitude": "18.066666666666666",
+    "longitude": "-15.966667",
+    "name": "Mauritania"
+  },
+  "mauritius": {
+    "capital": "Port Louis",
+    "code": "MU",
+    "latitude": "-20.15",
+    "longitude": "57.483333",
+    "name": "Mauritius"
+  },
+  "mexico": {
+    "capital": "Mexico City",
+    "code": "MX",
+    "latitude": "19.433333333333334",
+    "longitude": "-99.133333",
+    "name": "Mexico"
+  },
+  "moldova": {
+    "capital": "Chisinau",
+    "code": "MD",
+    "latitude": "47",
+    "longitude": "28.850000",
+    "name": "Moldova"
+  },
+  "monaco": {
+    "capital": "Monaco",
+    "code": "MC",
+    "latitude": "43.733333333333334",
+    "longitude": "7.416667",
+    "name": "Monaco"
+  },
+  "mongolia": {
+    "capital": "Ulaanbaatar",
+    "code": "MN",
+    "latitude": "47.916666666666664",
+    "longitude": "106.916667",
+    "name": "Mongolia"
+  },
+  "montenegro": {
+    "capital": "Podgorica",
+    "code": "ME",
+    "latitude": "42.43333333333333",
+    "longitude": "19.266667",
+    "name": "Montenegro"
+  },
+  "montserrat": {
+    "capital": "Plymouth",
+    "code": "MS",
+    "latitude": "16.7",
+    "longitude": "-62.216667",
+    "name": "Montserrat"
+  },
+  "morocco": {
+    "capital": "Rabat",
+    "code": "MA",
+    "latitude": "34.016666666666666",
+    "longitude": "-6.816667",
+    "name": "Morocco"
+  },
+  "mozambique": {
+    "capital": "Maputo",
+    "code": "MZ",
+    "latitude": "-25.95",
+    "longitude": "32.583333",
+    "name": "Mozambique"
+  },
+  "myanmar": {
+    "capital": "Rangoon",
+    "code": "MM",
+    "latitude": "16.8",
+    "longitude": "96.150000",
+    "name": "Myanmar"
+  },
+  "namibia": {
+    "capital": "Windhoek",
+    "code": "NA",
+    "latitude": "-22.566666666666666",
+    "longitude": "17.083333",
+    "name": "Namibia"
+  },
+  "nauru": {
+    "capital": "Yaren",
+    "code": "NR",
+    "latitude": "-0.5477",
+    "longitude": "166.920867",
+    "name": "Nauru"
+  },
+  "nepal": {
+    "capital": "Kathmandu",
+    "code": "NP",
+    "latitude": "27.716666666666665",
+    "longitude": "85.316667",
+    "name": "Nepal"
+  },
+  "netherlands": {
+    "capital": "Amsterdam",
+    "code": "NL",
+    "latitude": "52.35",
+    "longitude": "4.916667",
+    "name": "Netherlands"
+  },
+  "newcaledonia": {
+    "capital": "Noumea",
+    "code": "NC",
+    "latitude": "-22.266666666666666",
+    "longitude": "166.450000",
+    "name": "New Caledonia"
+  },
+  "newzealand": {
+    "capital": "Wellington",
+    "code": "NZ",
+    "latitude": "-41.3",
+    "longitude": "174.783333",
+    "name": "New Zealand"
+  },
+  "nicaragua": {
+    "capital": "Managua",
+    "code": "NI",
+    "latitude": "12.133333333333333",
+    "longitude": "-86.250000",
+    "name": "Nicaragua"
+  },
+  "niger": {
+    "capital": "Niamey",
+    "code": "NE",
+    "latitude": "13.516666666666667",
+    "longitude": "2.116667",
+    "name": "Niger"
+  },
+  "nigeria": {
+    "capital": "Abuja",
+    "code": "NG",
+    "latitude": "9.083333333333334",
+    "longitude": "7.533333",
+    "name": "Nigeria"
+  },
+  "niue": {
+    "capital": "Alofi",
+    "code": "NU",
+    "latitude": "-19.016666666666666",
+    "longitude": "-169.916667",
+    "name": "Niue"
+  },
+  "norfolkisland": {
+    "capital": "Kingston",
+    "code": "NF",
+    "latitude": "-29.05",
+    "longitude": "167.966667",
+    "name": "Norfolk Island"
+  },
+  "northerncyprus": {
+    "capital": "North Nicosia",
+    "code": "NULL",
+    "latitude": "35.183333",
+    "longitude": "33.366667",
+    "name": "Northern Cyprus"
+  },
+  "northernmarianaislands": {
+    "capital": "Saipan",
+    "code": "MP",
+    "latitude": "15.2",
+    "longitude": "145.750000",
+    "name": "Northern Mariana Islands"
+  },
+  "northkorea": {
+    "capital": "Pyongyang",
+    "code": "KP",
+    "latitude": "39.016666666666666",
+    "longitude": "125.750000",
+    "name": "North Korea"
+  },
+  "norway": {
+    "capital": "Oslo",
+    "code": "NO",
+    "latitude": "59.916666666666664",
+    "longitude": "10.750000",
+    "name": "Norway"
+  },
+  "oman": {
+    "capital": "Muscat",
+    "code": "OM",
+    "latitude": "23.616666666666667",
+    "longitude": "58.583333",
+    "name": "Oman"
+  },
+  "pakistan": {
+    "capital": "Islamabad",
+    "code": "PK",
+    "latitude": "33.68333333333333",
+    "longitude": "73.050000",
+    "name": "Pakistan"
+  },
+  "palau": {
+    "capital": "Melekeok",
+    "code": "PW",
+    "latitude": "7.483333333333333",
+    "longitude": "134.633333",
+    "name": "Palau"
+  },
+  "palestine": {
+    "capital": "Jerusalem",
+    "code": "PS",
+    "latitude": "31.766666666666666",
+    "longitude": "35.233333",
+    "name": "Palestine"
+  },
+  "panama": {
+    "capital": "Panama City",
+    "code": "PA",
+    "latitude": "8.966666666666667",
+    "longitude": "-79.533333",
+    "name": "Panama"
+  },
+  "papuanewguinea": {
+    "capital": "Port Moresby",
+    "code": "PG",
+    "latitude": "-9.45",
+    "longitude": "147.183333",
+    "name": "Papua New Guinea"
+  },
+  "paraguay": {
+    "capital": "Asuncion",
+    "code": "PY",
+    "latitude": "-25.266666666666666",
+    "longitude": "-57.666667",
+    "name": "Paraguay"
+  },
+  "peru": {
+    "capital": "Lima",
+    "code": "PE",
+    "latitude": "-12.05",
+    "longitude": "-77.050000",
+    "name": "Peru"
+  },
+  "philippines": {
+    "capital": "Manila",
+    "code": "PH",
+    "latitude": "14.6",
+    "longitude": "120.966667",
+    "name": "Philippines"
+  },
+  "pitcairnislands": {
+    "capital": "Adamstown",
+    "code": "PN",
+    "latitude": "-25.066666666666666",
+    "longitude": "-130.083333",
+    "name": "Pitcairn Islands"
+  },
+  "poland": {
+    "capital": "Warsaw",
+    "code": "PL",
+    "latitude": "52.25",
+    "longitude": "21.000000",
+    "name": "Poland"
+  },
+  "portugal": {
+    "capital": "Lisbon",
+    "code": "PT",
+    "latitude": "38.71666666666667",
+    "longitude": "-9.133333",
+    "name": "Portugal"
+  },
+  "puertorico": {
+    "capital": "San Juan",
+    "code": "PR",
+    "latitude": "18.466666666666665",
+    "longitude": "-66.116667",
+    "name": "Puerto Rico"
+  },
+  "qatar": {
+    "capital": "Doha",
+    "code": "QA",
+    "latitude": "25.283333333333335",
+    "longitude": "51.533333",
+    "name": "Qatar"
+  },
+  "republicofcongo": {
+    "capital": "Brazzaville",
+    "code": "CG",
+    "latitude": "-4.25",
+    "longitude": "15.283333",
+    "name": "Republic of Congo"
+  },
+  "romania": {
+    "capital": "Bucharest",
+    "code": "RO",
+    "latitude": "44.43333333333333",
+    "longitude": "26.100000",
+    "name": "Romania"
+  },
+  "russia": {
+    "capital": "Moscow",
+    "code": "RU",
+    "latitude": "55.75",
+    "longitude": "37.600000",
+    "name": "Russia"
+  },
+  "rwanda": {
+    "capital": "Kigali",
+    "code": "RW",
+    "latitude": "-1.95",
+    "longitude": "30.050000",
+    "name": "Rwanda"
+  },
+  "saintbarthelemy": {
+    "capital": "Gustavia",
+    "code": "BL",
+    "latitude": "17.883333333333333",
+    "longitude": "-62.850000",
+    "name": "Saint Barthelemy"
+  },
+  "sainthelena": {
+    "capital": "Jamestown",
+    "code": "SH",
+    "latitude": "-15.933333333333334",
+    "longitude": "-5.716667",
+    "name": "Saint Helena"
+  },
+  "saintkittsandnevis": {
+    "capital": "Basseterre",
+    "code": "KN",
+    "latitude": "17.3",
+    "longitude": "-62.716667",
+    "name": "Saint Kitts and Nevis"
+  },
+  "saintlucia": {
+    "capital": "Castries",
+    "code": "LC",
+    "latitude": "14",
+    "longitude": "-61.000000",
+    "name": "Saint Lucia"
+  },
+  "saintmartin": {
+    "capital": "Marigot",
+    "code": "MF",
+    "latitude": "18.0731",
+    "longitude": "-63.082200",
+    "name": "Saint Martin"
+  },
+  "saintpierreandmiquelon": {
+    "capital": "Saint-Pierre",
+    "code": "PM",
+    "latitude": "46.766666666666666",
+    "longitude": "-56.183333",
+    "name": "Saint Pierre and Miquelon"
+  },
+  "saintvincentandthegrenadines": {
+    "capital": "Kingstown",
+    "code": "VC",
+    "latitude": "13.133333333333333",
+    "longitude": "-61.216667",
+    "name": "Saint Vincent and the Grenadines"
+  },
+  "samoa": {
+    "capital": "Apia",
+    "code": "WS",
+    "latitude": "-13.816666666666666",
+    "longitude": "-171.766667",
+    "name": "Samoa"
+  },
+  "sanmarino": {
+    "capital": "San Marino",
+    "code": "SM",
+    "latitude": "43.93333333333333",
+    "longitude": "12.416667",
+    "name": "San Marino"
+  },
+  "saotomeandprincipe": {
+    "capital": "Sao Tome",
+    "code": "ST",
+    "latitude": "0.3333333333333333",
+    "longitude": "6.733333",
+    "name": "Sao Tome and Principe"
+  },
+  "saudiarabia": {
+    "capital": "Riyadh",
+    "code": "SA",
+    "latitude": "24.65",
+    "longitude": "46.700000",
+    "name": "Saudi Arabia"
+  },
+  "senegal": {
+    "capital": "Dakar",
+    "code": "SN",
+    "latitude": "14.733333333333333",
+    "longitude": "-17.633333",
+    "name": "Senegal"
+  },
+  "serbia": {
+    "capital": "Belgrade",
+    "code": "RS",
+    "latitude": "44.833333333333336",
+    "longitude": "20.500000",
+    "name": "Serbia"
+  },
+  "seychelles": {
+    "capital": "Victoria",
+    "code": "SC",
+    "latitude": "-4.616666666666667",
+    "longitude": "55.450000",
+    "name": "Seychelles"
+  },
+  "sierraleone": {
+    "capital": "Freetown",
+    "code": "SL",
+    "latitude": "8.483333333333333",
+    "longitude": "-13.233333",
+    "name": "Sierra Leone"
+  },
+  "singapore": {
+    "capital": "Singapore",
+    "code": "SG",
+    "latitude": "1.2833333333333332",
+    "longitude": "103.850000",
+    "name": "Singapore"
+  },
+  "sintmaarten": {
+    "capital": "Philipsburg",
+    "code": "SX",
+    "latitude": "18.016666666666666",
+    "longitude": "-63.033333",
+    "name": "Sint Maarten"
+  },
+  "slovakia": {
+    "capital": "Bratislava",
+    "code": "SK",
+    "latitude": "48.15",
+    "longitude": "17.116667",
+    "name": "Slovakia"
+  },
+  "slovenia": {
+    "capital": "Ljubljana",
+    "code": "SI",
+    "latitude": "46.05",
+    "longitude": "14.516667",
+    "name": "Slovenia"
+  },
+  "solomonislands": {
+    "capital": "Honiara",
+    "code": "SB",
+    "latitude": "-9.433333333333334",
+    "longitude": "159.950000",
+    "name": "Solomon Islands"
+  },
+  "somalia": {
+    "capital": "Mogadishu",
+    "code": "SO",
+    "latitude": "2.066666666666667",
+    "longitude": "45.333333",
+    "name": "Somalia"
+  },
+  "somaliland": {
+    "capital": "Hargeisa",
+    "code": "NULL",
+    "latitude": "9.55",
+    "longitude": "44.050000",
+    "name": "Somaliland"
+  },
+  "southafrica": {
+    "capital": "Pretoria",
+    "code": "ZA",
+    "latitude": "-25.7",
+    "longitude": "28.216667",
+    "name": "South Africa"
+  },
+  "southgeorgiaandsouthsandwichislands": {
+    "capital": "King Edward Point",
+    "code": "GS",
+    "latitude": "-54.283333",
+    "longitude": "-36.500000",
+    "name": "South Georgia and South Sandwich Islands"
+  },
+  "southkorea": {
+    "capital": "Seoul",
+    "code": "KR",
+    "latitude": "37.55",
+    "longitude": "126.983333",
+    "name": "South Korea"
+  },
+  "southsudan": {
+    "capital": "Juba",
+    "code": "SS",
+    "latitude": "4.85",
+    "longitude": "31.616667",
+    "name": "South Sudan"
+  },
+  "spain": {
+    "capital": "Madrid",
+    "code": "ES",
+    "latitude": "40.4",
+    "longitude": "-3.683333",
+    "name": "Spain"
+  },
+  "srilanka": {
+    "capital": "Colombo",
+    "code": "LK",
+    "latitude": "6.916666666666667",
+    "longitude": "79.833333",
+    "name": "Sri Lanka"
+  },
+  "sudan": {
+    "capital": "Khartoum",
+    "code": "SD",
+    "latitude": "15.6",
+    "longitude": "32.533333",
+    "name": "Sudan"
+  },
+  "suriname": {
+    "capital": "Paramaribo",
+    "code": "SR",
+    "latitude": "5.833333333333333",
+    "longitude": "-55.166667",
+    "name": "Suriname"
+  },
+  "svalbard": {
+    "capital": "Longyearbyen",
+    "code": "SJ",
+    "latitude": "78.21666666666667",
+    "longitude": "15.633333",
+    "name": "Svalbard"
+  },
+  "swaziland": {
+    "capital": "Mbabane",
+    "code": "SZ",
+    "latitude": "-26.316666666666666",
+    "longitude": "31.133333",
+    "name": "Swaziland"
+  },
+  "sweden": {
+    "capital": "Stockholm",
+    "code": "SE",
+    "latitude": "59.333333333333336",
+    "longitude": "18.050000",
+    "name": "Sweden"
+  },
+  "switzerland": {
+    "capital": "Bern",
+    "code": "CH",
+    "latitude": "46.916666666666664",
+    "longitude": "7.466667",
+    "name": "Switzerland"
+  },
+  "syria": {
+    "capital": "Damascus",
+    "code": "SY",
+    "latitude": "33.5",
+    "longitude": "36.300000",
+    "name": "Syria"
+  },
+  "taiwan": {
+    "capital": "Taipei",
+    "code": "TW",
+    "latitude": "25.033333333333335",
+    "longitude": "121.516667",
+    "name": "Taiwan"
+  },
+  "tajikistan": {
+    "capital": "Dushanbe",
+    "code": "TJ",
+    "latitude": "38.55",
+    "longitude": "68.766667",
+    "name": "Tajikistan"
+  },
+  "tanzania": {
+    "capital": "Dar es Salaam",
+    "code": "TZ",
+    "latitude": "-6.8",
+    "longitude": "39.283333",
+    "name": "Tanzania"
+  },
+  "thailand": {
+    "capital": "Bangkok",
+    "code": "TH",
+    "latitude": "13.75",
+    "longitude": "100.516667",
+    "name": "Thailand"
+  },
+  "thegambia": {
+    "capital": "Banjul",
+    "code": "GM",
+    "latitude": "13.45",
+    "longitude": "-16.566667",
+    "name": "The Gambia"
+  },
+  "timor-leste": {
+    "capital": "Dili",
+    "code": "TL",
+    "latitude": "-8.583333333333334",
+    "longitude": "125.600000",
+    "name": "Timor-Leste"
+  },
+  "togo": {
+    "capital": "Lome",
+    "code": "TG",
+    "latitude": "6.116666666666666",
+    "longitude": "1.216667",
+    "name": "Togo"
+  },
+  "tokelau": {
+    "capital": "Atafu",
+    "code": "TK",
+    "latitude": "-9.166667",
+    "longitude": "-171.833333",
+    "name": "Tokelau"
+  },
+  "tonga": {
+    "capital": "Nuku'alofa",
+    "code": "TO",
+    "latitude": "-21.133333333333333",
+    "longitude": "-175.200000",
+    "name": "Tonga"
+  },
+  "trinidadandtobago": {
+    "capital": "Port of Spain",
+    "code": "TT",
+    "latitude": "10.65",
+    "longitude": "-61.516667",
+    "name": "Trinidad and Tobago"
+  },
+  "tunisia": {
+    "capital": "Tunis",
+    "code": "TN",
+    "latitude": "36.8",
+    "longitude": "10.183333",
+    "name": "Tunisia"
+  },
+  "turkey": {
+    "capital": "Ankara",
+    "code": "TR",
+    "latitude": "39.93333333333333",
+    "longitude": "32.866667",
+    "name": "Turkey"
+  },
+  "turkmenistan": {
+    "capital": "Ashgabat",
+    "code": "TM",
+    "latitude": "37.95",
+    "longitude": "58.383333",
+    "name": "Turkmenistan"
+  },
+  "turksandcaicosislands": {
+    "capital": "Grand Turk",
+    "code": "TC",
+    "latitude": "21.466666666666665",
+    "longitude": "-71.133333",
+    "name": "Turks and Caicos Islands"
+  },
+  "tuvalu": {
+    "capital": "Funafuti",
+    "code": "TV",
+    "latitude": "-8.516666666666667",
+    "longitude": "179.216667",
+    "name": "Tuvalu"
+  },
+  "uganda": {
+    "capital": "Kampala",
+    "code": "UG",
+    "latitude": "0.31666666666666665",
+    "longitude": "32.550000",
+    "name": "Uganda"
+  },
+  "ukraine": {
+    "capital": "Kyiv",
+    "code": "UA",
+    "latitude": "50.43333333333333",
+    "longitude": "30.516667",
+    "name": "Ukraine"
+  },
+  "unitedarabemirates": {
+    "capital": "Abu Dhabi",
+    "code": "AE",
+    "latitude": "24.466666666666665",
+    "longitude": "54.366667",
+    "name": "United Arab Emirates"
+  },
+  "unitedkingdom": {
+    "capital": "London",
+    "code": "GB",
+    "latitude": "51.5",
+    "longitude": "-0.083333",
+    "name": "United Kingdom"
+  },
+  "unitedstates": {
+    "capital": "Washington",
+    "code": "US",
+    "latitude": "-77.000000",
+    "longitude": "38.883333",
+    "name": "United States"
+  },
+  "uruguay": {
+    "capital": "Montevideo",
+    "code": "UY",
+    "latitude": "-34.85",
+    "longitude": "-56.166667",
+    "name": "Uruguay"
+  },
+  "usminoroutlyingislands": {
+    "capital": "Washington",
+    "code": "UM",
+    "latitude": "-77.000000",
+    "longitude": "38.883333",
+    "name": "US Minor Outlying Islands"
+  },
+  "usvirginislands": {
+    "capital": "Charlotte Amalie",
+    "code": "VI",
+    "latitude": "18.35",
+    "longitude": "-64.933333",
+    "name": "US Virgin Islands"
+  },
+  "uzbekistan": {
+    "capital": "Tashkent",
+    "code": "UZ",
+    "latitude": "41.31666666666667",
+    "longitude": "69.250000",
+    "name": "Uzbekistan"
+  },
+  "vanuatu": {
+    "capital": "Port-Vila",
+    "code": "VU",
+    "latitude": "-17.733333333333334",
+    "longitude": "168.316667",
+    "name": "Vanuatu"
+  },
+  "vaticancity": {
+    "capital": "Vatican City",
+    "code": "VA",
+    "latitude": "41.9",
+    "longitude": "12.450000",
+    "name": "Vatican City"
+  },
+  "venezuela": {
+    "capital": "Caracas",
+    "code": "VE",
+    "latitude": "10.483333333333333",
+    "longitude": "-66.866667",
+    "name": "Venezuela"
+  },
+  "vietnam": {
+    "capital": "Hanoi",
+    "code": "VN",
+    "latitude": "21.033333333333335",
+    "longitude": "105.850000",
+    "name": "Vietnam"
+  },
+  "wallisandfutuna": {
+    "capital": "Mata-Utu",
+    "code": "WF",
+    "latitude": "-13.95",
+    "longitude": "-171.933333",
+    "name": "Wallis and Futuna"
+  },
+  "westernsahara": {
+    "capital": "El-AaiÃºn",
+    "code": "EH",
+    "latitude": "27.153611",
+    "longitude": "-13.203333",
+    "name": "Western Sahara"
+  },
+  "yemen": {
+    "capital": "Sanaa",
+    "code": "YE",
+    "latitude": "15.35",
+    "longitude": "44.200000",
+    "name": "Yemen"
+  },
+  "zambia": {
+    "capital": "Lusaka",
+    "code": "ZM",
+    "latitude": "-15.416666666666666",
+    "longitude": "28.283333",
+    "name": "Zambia"
+  },
+  "zimbabwe": {
+    "capital": "Harare",
+    "code": "ZW",
+    "latitude": "-17.816666666666666",
+    "longitude": "31.033333",
+    "name": "Zimbabwe"
+  }
+}
